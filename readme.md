@@ -4,7 +4,7 @@ A traffic light controller implemented in Verilog, designed and tested as part o
 
 ## Overview
 
-Controls traffic lights at a 4-way intersection with an east-west main road, a north left-turn lane, and an east left-turn lane. Uses a finite state machine (FSM) with a countdown timer to manage green and yellow phases across three traffic states.
+Controls traffic lights at a 4-way intersection with an east-west main road, a north left-turn lane, and an east left-turn lane. Uses a finite state machine (FSM) with a countdown timer to manage green, yellow, and red intervals across three traffic states.
 
 ## States
 
