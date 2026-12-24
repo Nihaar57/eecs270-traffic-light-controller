@@ -1,6 +1,6 @@
 # Traffic Light Controller
 
-A hardware description of a traffic light controller implemented in Verilog for EECS 270 (Digital Logic Design) at the University of Michigan.
+A hardware description of a traffic light controller written in Verilog for EECS 270 (Digital Logic Design) at the University of Michigan.
 
 ## Overview
 
